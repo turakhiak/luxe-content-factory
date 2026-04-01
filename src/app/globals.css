@@ -1,0 +1,104 @@
+:root {
+  --bg: #0c0c14;
+  --bg-card: #13131f;
+  --bg-elevated: #1a1a2e;
+  --bg-surface: #0f0f1a;
+  --border: rgba(226, 181, 90, 0.08);
+  --border-hover: rgba(226, 181, 90, 0.18);
+  --border-active: rgba(226, 181, 90, 0.35);
+  --gold: #e2b55a;
+  --gold-dim: #c49a3a;
+  --gold-muted: rgba(226, 181, 90, 0.15);
+  --text: #e8e4dc;
+  --text-secondary: #9a9690;
+  --text-tertiary: #5c5954;
+  --green: #34d399;
+  --green-bg: rgba(52, 211, 153, 0.1);
+  --amber: #f59e0b;
+  --amber-bg: rgba(245, 158, 11, 0.1);
+  --blue: #60a5fa;
+  --blue-bg: rgba(96, 165, 250, 0.1);
+  --red: #f87171;
+  --red-bg: rgba(248, 113, 113, 0.1);
+  --purple: #a78bfa;
+  --purple-bg: rgba(167, 139, 250, 0.1);
+  --radius: 10px;
+  --radius-lg: 14px;
+  --radius-sm: 6px;
+  --font-display: "Fraunces", serif;
+  --font-body: "Outfit", sans-serif;
+  --font-mono: "SF Mono", "Fira Code", monospace;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+input, select, textarea, button {
+  font-family: var(--font-body);
+}
+
+input[type="text"], input[type="password"], textarea {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 9px 12px;
+  font-size: 13px;
+  outline: none;
+  transition: border-color 0.2s;
+  width: 100%;
+}
+
+input[type="text"]:focus, input[type="password"]:focus, textarea:focus {
+  border-color: var(--border-active);
+}
+
+input[type="text"]::placeholder, input[type="password"]::placeholder {
+  color: var(--text-tertiary);
+}
+
+select {
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  padding: 6px 10px;
+  font-size: 12px;
+  outline: none;
+  cursor: pointer;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  font-size: 13px;
+  border-radius: var(--radius-sm);
+  padding: 7px 16px;
+  transition: all 0.15s;
+}
+
+::selection {
+  background: var(--gold-muted);
+  color: var(--gold);
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--border-hover);
+  border-radius: 3px;
+}
